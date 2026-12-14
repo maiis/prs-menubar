@@ -2,7 +2,7 @@
 
 All notable changes to PRs MenuBar will be documented in this file.
 
-## [2.0] - Unreleased
+## [2.0] - 2026-12-14
 
 ### Added
 - Redesigned menu bar panel: pull requests are now cards in a scrollable list, with author avatars, colored label chips, and live relative timestamps
